@@ -1,0 +1,16 @@
+{
+  "name": "escape-macro",
+  "version": "1.0.0",
+  "description": "Windows 정각 클릭 매크로 (새로고침 + 지정 위치 연속 클릭)",
+  "main": "macro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "koffi": "^3.4.1"
+  }
+}
